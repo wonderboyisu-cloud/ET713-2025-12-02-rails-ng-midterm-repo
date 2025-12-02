@@ -1,0 +1,1 @@
+# ET713-2025-12-02-rails-ng-midterm-repo
